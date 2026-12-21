@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form >
+        <label for="name" id="name">Firstname</label>
+        <input type="text" name="fistname" max="30" required>(max 30 char a-z and A-Z)
+        <br><br>
+        <label for="lname" id="lname">Lastname</label>
+        <input type="text" name="lname" max="30" required>(max 30 char a-z and A-Z)
+        <br><br>
+        <label for="dob">Date of Birth</label>
+        <input type="date" >
+        <br><br>
+        <label for="email">Email</label>
+        <input type="email" name="email" required >
+        <br><br>
+        <label for="mobile">Mobile number</label>
+        <input type="tel" name="mobile" required>(10 digit number)
+        <br><br>
+        <label for="gender">gender</label>
+        <input type="radio" name="gender" value="male">Male
+        <input type="radio" name="gender" value="Female">FeMale
+        <br><br>
+        <label for="address">Address</label>
+        <textarea name="address" ></textarea>
+        <br><br>
+        <label for="city">city</label>
+        <input type="text" max="30" name="city" >(max 30 charcters a-z and A-Z)
+        <br><br>
+        <label for="pincode">Pincode</label>
+        <input type="number" name="pincode" max="6">(6 digit number)
+        <br><br>
+        <label for="state">State</label>
+        <input type="text" max="30" name="state" >(max 30 charscters a-z and A-Z)
+        <br><br>
+        <label for="county">Country</label>
+        <input type="text" name="country">
+        <br><br>
+        <label for="hobbies">Hobbies</label>
+        <input type="checkbox" name="hobbies" id="drawing">
+        <label for="drawing">Drawing</label>
+        <input type="checkbox" name="hobbies" id="singing">
+        <label for="singing">singing</label>
+        <input type="checkbox" name="hobbies" id="sketching">
+        <label for="sketching">sketching</label>
+        <input type="checkbox" name="hobbies" id="others">
+        <label for="others">others</label>
+        <input type="text" name="others" >
+        <br><br>
+        <label for="qualification">Qualification</label>
+        <table border="1">
+            <tr>
+                <th>sl.no</th>
+                <th>Examination</th>
+                <th>board</th>
+                <th>percentage</th>
+                <th>year of passing</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>class X</td>
+                <td><input type="text" name="board10"></td>
+                <td><input type="text" name="percentage10"></td>
+                <td><input type="text" name="yearofpassing10"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>class XII</td>
+                <td><input type="text" name="board12"></td>
+                <td><input type="text" name="percentage12"></td>
+                <td><input type="text" name="yearofpassing12"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text" name="boardG"></td>
+                <td><input type="text" name="percentageG"></td>
+                <td><input type="text" name="yearofpassingG"></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Masters</td>
+                <td><input type="text" name="boardM"></td>
+                <td><input type="text" name="percentageM"></td>
+                <td><input type="text" name="yearofpassingM"></td>
+            </tr>
+            <tr>
+                <td colspan="2"></td>
+                <td>(10 char max)</td>
+                <td>(upto 2 decimal)</td>
+                <td></td>
+            </tr>
+        </table>
+        <br><br> 
+        <label for="course">Courses Applied For</label>
+        <input type="radio" name="course" value="Bca">BCA
+        <input type="radio" name="course" value="Bcom">BCom
+        <input type="radio" name="course" value="Bsc">BSC
+        <input type="radio" name="course" value="Ba">BA
+        <br><br>
+        <center>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</center>
+<br>
+    </form>
+    
+</body>
+</html>

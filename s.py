@@ -1,139 +1,49 @@
-'''s=input("enter the string")
-i=len(s)-1
-while i>=0:
-	print(s[i])
-	i=i-1
-    
-s=input("enter the string")
-n=len(s)
-i=-1
-while i>=-n:
-	print(s[i])
-	i=i-1
-
-s=input("enter the string")
-sub=input("enter the sub string")
-if sub in s:
-    print("found")
-else:    
-	print("not found")
-    
-
-s=input("enter the string")
-#print(s.title())
-#print(chr(ord("a")-32))
-result=" "
-i=0
-while i<len(s):
-    if i==0 or s[i-1]==" ":
-		if s[i]>="a" and s[i]<="z":
-			result=result+chr(ord(s[i])-32)
-		else:
-			result=result+s[i]
-    else:
-		result=result+s[i]
-	i=i+1
-print(result)
+import sys
 
 
-s1=input("enter the string")
-s2=input("enter the string")
-if len(s1)==len(s2):
-    if sorted(s1)==sorted(s2):
-        print("anagram")
-    else:
-        print("not anagram")
-else:
-    print("not anagram")
+def solve():
+    data = sys.stdin.read().split()
+    if not data:
+        return
 
-s1=input("enter the string")
-s2=input("enter the string")
-if len(s1)!=len(s2):
-    print("not anagram")
-else:
-    x=1
-    for ch in s1:
-        if s1.count(ch)!=s2.count(ch):
-            x=0
-            break
-    if x==1:
-        print("anagram")
-    else:
-        print("not anagram")
+    idx = 0
+    W = int(data[idx]); idx += 1
+    H = int(data[idx]); idx += 1
+    N = int(data[idx]); idx += 1
+    K = int(data[idx]); idx += 1
 
-s1=input("enter the string")
-ch=input("enter the string")
-count=0
-for i in s1:
-    if i==ch:
-        count+=1
-print(count)
+    shadows = []
+    for _ in range(K):
+        b_id = int(data[idx])
+        x = int(data[idx + 1])
+        y = int(data[idx + 2])
+        w = int(data[idx + 3])
+        h = int(data[idx + 4])
+        L = int(data[idx + 5])
+        R = int(data[idx + 6])
+        idx += 7
+        shadows.append((x, y, x + w, y + h, L, R))
+
+    QL = int(data[idx]); idx += 1
+    QR = int(data[idx]); idx += 1
+
+    max_area = 0
+
+    for t in range(QL, QR + 1):
+        grid = [[False] * W for _ in range(H)]
+        for x1, y1, x2, y2, L, R in shadows:
+            if L <= t <= R:
+                for cy in range(y1, y2):
+                    row = grid[cy]
+                    for cx in range(x1, x2):
+                        row[cx] = True
+
+        area = sum(sum(row) for row in grid)
+        if area > max_area:
+            max_area = area
+
+    print(max_area, end="")
 
 
-s1=input("enter the string")
-s2=input("enter the string")
-if len(s1)!=len(s2):
-    print("not anagram")
-else:
-    visited=[]
-    x=1
-    i=0
-    while i<len(s1):
-        ch=s1[i]
-        if ch not in visited:
-            c1=0
-            c2=0
-            j=0
-            while j<len(s1):
-                if s1[j]==ch:
-                    c1=c1+1
-                j=j+1
-            j=0
-            while j<len(s1):
-                if s2[j]==ch:
-                    c2=c2+1
-                j=j+1
-            if c1!=c2:
-                x=0
-                print("not anagram")
-                break
-            visited.append(ch)
-        i=i+1
-    if x==1:
-        print("anagram")
-    else:
-        print("not")        
-'''
-
-# s1=input("enter the string")
-# s2=input("enter the string")
-# if len(s1)!=len(s2):
-#     print("not anagram")
-# else:
-#     visited=[]
-#     x=1
-#     i=0
-#     while i<len(s1):
-#         ch=s1[i]
-#         c1=0
-#         c2=0
-#         j=0
-#         while j<len(s1):
-#             if s1[j]==ch:
-#                 c1=c1+1
-#             j=j+1
-#         j=0
-#         while j<len(s1):
-#             if s2[j]==ch:
-#                 c2=c2+1
-#             j=j+1
-#         if c1!=c2:
-#             x=0
-#             print("not anagram")
-#             break
-#         i=i+1
-#     if x==1:
-#         print("anagram")
-#     else:
-#         print("not")      
-
+if __name__ == "__main__":
+    solve()

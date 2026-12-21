@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration page</title>
+</head>
+<body>
+    <br><br>
+    <form >
+        <label for="name" id="name">Firstname</label>
+        <input type="text" name="fistname" required>
+        <br><br>
+        <label for="mname" id="mname">middlename</label>
+        <input type="text" name="middlename" >
+        <br><br>
+        <label for="lname" id="lname">lastname</label>
+        <input type="text" name="lastname" >
+        <br><br>
+        <label for="course">Course</label>
+        <select name="course">
+            <option value="" disabled selected>course</option>
+            <option >btech</option>
+            <option >bba</option>
+            <option >bcom</option>
+            <option >bca</option>
+            <option >law</option>
+        </select>
+        <br><br>
+        <label for="gender">Gender</label>
+        <br>
+        <input type="radio" name="gender" value="male">male
+        <br>
+        <input type="radio" name="gender" value="Female">Female
+        <br>
+        <input type="radio" name="gender" value="other">other
+        <br><br>
+        <label for="phone">Phone:</label>
+        <input type="text" value="+91" readonly>
+        <input type="tel" >
+        <br><br>
+        <label for="address">Address</label>
+        <textarea name="address" rows="5" cols="20"></textarea>
+        <br><br>
+        <label for="email">Email</label>
+        <input type="email" name="email" required>
+        <br><br>
+        <label for="pass">password</label>
+        <input type="password" name="password" required>
+        <br><br>
+        <label for="repass">Re-type password</label>
+        <input type="password" name="repassword" required> 
+        <br><br>
+        <input type="submit" value="sumbit">
+    
+    </form>
+</body>
+</html>

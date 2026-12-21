@@ -54,3 +54,23 @@ else:
 '''
 
 
+from threading import Thread
+class First(Thread):
+    def run(self):
+    #   for _ in range(5):
+        a= input("uewbfw")
+    def run1(self):
+        for _ in range(5):
+             print("bsduyfhw")
+class Second(Thread):
+   def run(self):
+      for _ in range(5):
+         print("Peeku...")
+
+t1 = First()  
+t2 = Second() # New/Born State
+
+t1.start() # run() --> First
+t2.start() # run()  --> Second
+t3=Thread(target=t1.run1)
+t3.start()

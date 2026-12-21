@@ -1,0 +1,54 @@
+<!-- 2.
+
+Feedback Form
+Scenario: Create a feedback form for an event that includes:
+
+Event Name (Text input)
+Your Name (Text input)
+Rating (Dropdown with options: Excellent, Good, Average, Poor)
+Feedback (Multiline textarea)
+Would you recommend this event to others? (Yes/No using radio buttons)
+Submit and Reset buttons -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+<body>
+    <h2>Feedback Form</h2>
+    <form >
+        <!-- Event Name (Text input) -->
+        <label for="event">Event:</label>
+        <input type="text" name="event" placeholder="enter the event name" required>
+        <br><br>
+        <!-- Your Name (Text input) -->
+        <label for="name">Name</label>
+        <input type="text" name="fullname" placeholder="enter your name" required >
+        <br><br>
+        <!-- Rating (Dropdown with options: Excellent, Good, Average, Poor) -->
+         <label for="rating">Rating</label>
+         <select name="rating" >
+            <option >Excellent</option>
+            <option >Good</option>
+            <option >Avg</option>
+            <option >Poor</option>
+            <option value="select rating" disabled selected></option>
+         </select>
+         <br><br>
+        <!-- Feedback (Multiline textarea) -->
+         <label for="feedback">Feedback</label>
+         <textarea name="feedback" rows="4" cols="30"></textarea>
+         <br><br>
+        <!-- Would you recommend this event to others? (Yes/No using radio buttons) -->
+         <label for="recomend">Would you recommend this event to others</label>
+         <input type="radio" name="recomend" value="yes">yes 
+         <input type="radio" name="recomend" value="no">no  
+        <!-- Submit and Reset buttons -->
+         <input type="submit" value="sumbit">
+         <input type="reset" value="reset">
+    </form>
+    
+</body>
+</html>

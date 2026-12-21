@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Trails | Contact & Inquiries</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Heritage Trails</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item" >
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Destinations
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="destination.html">All Destinations</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="place_temple.html">Ancient Temples</a></li>
+                            <li><a class="dropdown-item" href="place_forts.html">Historic Forts</a></li>
+                            <li><a class="dropdown-item" href="place_wildlife.html">Wildlife Reserves</a></li>
+                            <li><a class="dropdown-item" href="place_waterfalls.html">Scenic Waterfalls</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a  class="nav-link"  href="itineraries.html">Itineraries</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"  href="cuisine.html">Cuisine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"  href="stay.html">Stay</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search" action="destination.html">
+                    <input class="form-control me-2" type="search" placeholder="Search places..." aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+<main>
+        <!-- 1. PAGE HEADER -->
+        <header class="bg-dark text-white py-5 text-center">
+            <div class="container">
+                <h1 class="fw-bold">Contact &amp; Inquiries</h1>
+                <p class="lead text-secondary mb-0">Have questions about routes, stays, or custom itineraries? Drop us a message.</p>
+            </div>
+        </header>
+
+        <!-- 2. CONTACT SECTION (2-COLUMN) -->
+        <section class="container my-5">
+            <div class="row g-5">
+                <!-- LEFT COLUMN: INQUIRY FORM -->
+                <div class="col-lg-7">
+                    <h3 class="fw-bold mb-3">Send Us a Message</h3>
+                    <form action="#" method="post" class="card border-0 shadow-sm p-4">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="fullName" class="form-label fw-semibold">Full Name</label>
+                                <input type="text" class="form-control" id="fullName" placeholder="Enter your name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-semibold">Email Address</label>
+                                <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="topic" class="form-label fw-semibold">Inquiry Topic</label>
+                                <select id="topic" class="form-select">
+                                    <option selected>Custom Itinerary Planning</option>
+                                    <option>Stay &amp; Resort Booking</option>
+                                    <option>Wildlife Safari Permit Guidance</option>
+                                    <option>General Question</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label fw-semibold">Message</label>
+                                <textarea class="form-control" id="message" rows="5" placeholder="Tell us your travel dates, group size, or questions..." required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-dark px-4">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- RIGHT COLUMN: CONTACT INFO -->
+                <div class="col-lg-5">
+                    <div class="card border-0 bg-light shadow-sm p-4 h-100">
+                        <h4 class="fw-bold mb-3">Travel Desk Info</h4>
+                        <p class="text-muted small mb-4">
+                            Our heritage guide team is happy to help you plan temple circuits, fort visits, safari schedules, and regional stays.
+                        </p>
+
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-3">
+                                <strong>Address:</strong><br>
+                                <span class="text-muted small">Heritage Trails Desk, Indore, Madhya Pradesh, India</span>
+                            </li>
+                            <li class="mb-3">
+                                <strong>Email:</strong><br>
+                                <a href="mailto:hello@heritagetrails.example" class="text-decoration-none small">hello@heritagetrails.example</a>
+                            </li>
+                            <li class="mb-3">
+                                <strong>Phone:</strong><br>
+                                <span class="text-muted small">+91 98765 43210</span>
+                            </li>
+                            <li class="mb-3">
+                                <strong>Hours:</strong><br>
+                                <span class="text-muted small">Mon – Sat: 9:30 AM – 6:30 PM IST</span>
+                            </li>
+                        </ul>
+
+                        <hr>
+                        <h6 class="fw-bold mb-2">Helpful Links</h6>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="itineraries.html" class="btn btn-outline-dark btn-sm">Itineraries</a>
+                            <a href="stay.html" class="btn btn-outline-dark btn-sm">Where to Stay</a>
+                            <a href="destination.html" class="btn btn-outline-dark btn-sm">All Destinations</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer class="bg-dark text-light pt-5 pb-4 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>Heritage Trails</h5>
+                    <p class="small text-secondary">Curated cultural guides, architectural deep-dives, and regional
+                        travel itineraries.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="destination.html" class="text-secondary text-decoration-none">All
+                                Destinations</a></li>
+                        <li class="mb-1"><a href="itineraries.html" class="text-secondary text-decoration-none">Travel
+                                Itineraries</a></li>
+                        <li class="mb-1"><a href="cuisine.html" class="text-secondary text-decoration-none">Local
+                                Cuisine</a></li>
+                        <li class="mb-1"><a href="festival.html" class="text-secondary text-decoration-none">Festival
+                                Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h6>Plan Your Visit</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="tips.html" class="text-secondary text-decoration-none">Travel Tips</a></li>
+<li class="mb-1"><a href="faq.html" class="text-secondary text-decoration-none">FAQs</a></li>
+                        <li class="mb-1"><a href="about.html" class="text-secondary text-decoration-none">About Us</a>
+                        </li>
+                        <li class="mb-1"><a href="stay.html" class="text-secondary text-decoration-none">Where to
+                                Stay</a></li>
+                        <li class="mb-1"><a href="gallery.html" class="text-secondary text-decoration-none">Photo
+                                Gallery</a></li>
+                        <li class="mb-1"><a href="contact.html" class="text-secondary text-decoration-none">Contact &
+                                Inquiries</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-center small text-secondary mb-0">© 2026 Heritage Trails. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

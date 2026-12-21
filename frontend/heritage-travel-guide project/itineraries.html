@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Trails | Travel Itineraries</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Heritage Trails</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item" >
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Destinations
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="destination.html">All Destinations</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="place_temple.html">Ancient Temples</a></li>
+                            <li><a class="dropdown-item" href="place_forts.html">Historic Forts</a></li>
+                            <li><a class="dropdown-item" href="place_wildlife.html">Wildlife Reserves</a></li>
+                            <li><a class="dropdown-item" href="place_waterfalls.html">Scenic Waterfalls</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="itineraries.html">Itineraries</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cuisine.html">Cuisine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="stay.html">Stay</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search" action="destination.html">
+                    <input class="form-control me-2" type="search" placeholder="Search places..." aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <main>
+        <!-- 1. PAGE HEADER -->
+        <header class="bg-dark text-white py-5 text-center">
+            <div class="container">
+                <h1 class="fw-bold">Travel Itineraries</h1>
+                <p class="lead text-secondary mb-0">Thoughtfully paced 3-day, 5-day &amp; 7-day cultural routes.</p>
+            </div>
+        </header>
+
+        <!-- 2. ITINERARY PLANS -->
+        <section class="container my-5">
+            <!-- PLAN 1: 3-DAY HERITAGE & NATURE -->
+            <div class="mb-5">
+                <div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
+                    <div>
+                        <h2 class="fw-bold mb-1">3-Day Heritage &amp; Temple Trail</h2>
+                        <p class="text-muted mb-0">Ideal for a long weekend covering sacred architecture and historic forts.</p>
+                    </div>
+                    <span class="badge bg-warning text-dark fs-6 px-3 py-2">Weekend Plan</span>
+                </div>
+
+                <div class="accordion shadow-sm" id="itinerary3Day">
+                    <!-- Day 1 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#day1" aria-expanded="true" aria-controls="day1">
+                                Day 1: Ancient Temples &amp; Cultural Evening
+                            </button>
+                        </h2>
+                        <div id="day1" class="accordion-collapse collapse show" data-bs-parent="#itinerary3Day">
+                            <div class="accordion-body text-muted">
+                                <strong>Morning:</strong> Arrive early and explore the intricately carved sandstone sanctums before the midday crowd.<br>
+                                <strong>Afternoon:</strong> Enjoy a traditional regional thali at a local courtyard eatery.<br>
+                                <strong>Evening:</strong> Attend the sunset Sound &amp; Light Show narrating centuries of dynastic history.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 2 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#day2" aria-expanded="false" aria-controls="day2">
+                                Day 2: Historic Forts &amp; Royal Palaces
+                            </button>
+                        </h2>
+                        <div id="day2" class="accordion-collapse collapse" data-bs-parent="#itinerary3Day">
+                            <div class="accordion-body text-muted">
+                                <strong>Morning:</strong> Drive up to the hilltop citadel and walk through the massive fortified gateways and turquoise-tiled palaces.<br>
+                                <strong>Afternoon:</strong> Visit the nearby heritage museum and stroll through the old artisan bazaar.<br>
+                                <strong>Evening:</strong> Watch the sunset from the western ramparts overlooking the valley.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 3 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#day3" aria-expanded="false" aria-controls="day3">
+                                Day 3: Scenic Waterfalls &amp; Departure
+                            </button>
+                        </h2>
+                        <div id="day3" class="accordion-collapse collapse" data-bs-parent="#itinerary3Day">
+                            <div class="accordion-body text-muted">
+                                <strong>Morning:</strong> Head out to the forested gorges and enjoy the panoramic waterfall viewpoints.<br>
+                                <strong>Afternoon:</strong> Relax by the tranquil downstream pools before picking up local handicrafts.<br>
+                                <strong>Evening:</strong> Depart for your onward journey from the nearest rail junction or airport.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PLAN 2: 7-DAY GRAND CIRCUIT -->
+            <div class="card border-0 bg-light shadow-sm p-4">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-8">
+                        <h3 class="fw-bold mb-2">7-Day Grand Heritage &amp; Wildlife Circuit</h3>
+                        <p class="text-muted mb-3">
+                            Combine everything in the 3-day trail with <strong>2 full days of open-jeep tiger safaris</strong> at the Wildlife Reserves, a local street-food tasting walk, and a relaxed stay at a heritage palace hotel.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="badge bg-dark">Temples</span>
+                            <span class="badge bg-dark">Historic Forts</span>
+                            <span class="badge bg-dark">Jungle Safari</span>
+                            <span class="badge bg-dark">Waterfalls</span>
+                            <span class="badge bg-dark">Local Cuisine</span>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-md-end">
+                        <a href="contact.html" class="btn btn-dark px-4 mb-2">Request Custom Plan</a><br>
+                        <a href="stay.html" class="btn btn-outline-secondary btn-sm">Browse Suggested Stays</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- footer -->
+    <footer class="bg-dark text-light pt-5 pb-4 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>Heritage Trails</h5>
+                    <p class="small text-secondary">Curated cultural guides, architectural deep-dives, and regional
+                        travel itineraries.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="destination.html" class="text-secondary text-decoration-none">All
+                                Destinations</a></li>
+                        <li class="mb-1"><a href="itineraries.html" class="text-secondary text-decoration-none">Travel
+                                Itineraries</a></li>
+                        <li class="mb-1"><a href="cuisine.html" class="text-secondary text-decoration-none">Local
+                                Cuisine</a></li>
+                        <li class="mb-1"><a href="festival.html" class="text-secondary text-decoration-none">Festival
+                                Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h6>Plan Your Visit</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="about.html" class="text-secondary text-decoration-none">About Us</a>
+                        </li>
+                        <li class="mb-1"><a href="stay.html" class="text-secondary text-decoration-none">Where to
+                                Stay</a></li>
+                            <li class="mb-1"><a href="tips.html" class="text-secondary text-decoration-none">Travel Tips</a></li>
+<li class="mb-1"><a href="faq.html" class="text-secondary text-decoration-none">FAQs</a></li>
+                        <li class="mb-1"><a href="gallery.html" class="text-secondary text-decoration-none">Photo
+                                Gallery</a></li>
+                        <li class="mb-1"><a href="contact.html" class="text-secondary text-decoration-none">Contact &
+                                Inquiries</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-center small text-secondary mb-0">© 2026 Heritage Trails. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

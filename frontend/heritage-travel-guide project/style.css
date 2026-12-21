@@ -1,0 +1,15 @@
+body{
+    display: flex;
+     flex-direction: column; 
+    min-height: 100vh;
+}
+.hero-section {
+  min-height: 75vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('images/hero.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}

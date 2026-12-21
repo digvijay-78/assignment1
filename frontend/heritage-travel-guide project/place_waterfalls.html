@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Trails | Scenic Waterfalls</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Heritage Trails</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Destinations
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="destination.html">All Destinations</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="place_temple.html">Ancient
+                                    Temples</a></li>
+                            <li><a class="dropdown-item" href="place_forts.html">Historic Forts</a></li>
+                            <li><a class="dropdown-item" href="place_wildlife.html">Wildlife Reserves</a></li>
+                            <li><a class="dropdown-item active" aria-current="page"  href="place_waterfalls.html">Scenic Waterfalls</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="itineraries.html">Itineraries</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cuisine.html">Cuisine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="stay.html">Stay</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search" action="destination.html">
+                    <input class="form-control me-2" type="search" placeholder="Search places..." aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+<main>
+        <!-- 1. PAGE HEADER -->
+        <header class="bg-dark text-white py-5 text-center">
+            <div class="container">
+                <h1 class="fw-bold">Scenic Waterfalls</h1>
+                <p class="lead text-secondary mb-0">Roaring river cascades, marble gorges &amp; lush monsoon viewpoints.</p>
+            </div>
+        </header>
+
+        <!-- 2. DETAIL CONTENT (2-COLUMN: MAIN + SIDEBAR) -->
+        <section class="container my-5">
+            <div class="row g-4">
+                <!-- LEFT COLUMN (Main Story) -->
+                <div class="col-lg-8">
+                    <img src="images/waterfall.jpg" class="img-fluid rounded shadow-sm mb-4 w-100" alt="Scenic Waterfalls"
+                        style="max-height: 420px; object-fit: cover;">
+
+                    <h2 class="fw-bold mb-3">Natural Wonders &amp; Forested Gorges</h2>
+                    <p class="text-muted">
+                        Carved over millennia through rugged plateaus and towering marble cliffs, these breathtaking waterfalls offer a refreshing escape into nature. During and right after the monsoon, the cascades thunder down deep canyons surrounded by misty greenery and echoing valleys.
+                    </p>
+                    <p class="text-muted mb-4">
+                        Whether you prefer an easy walk to panoramic viewpoints or a peaceful afternoon near tranquil pools and forested trails, these natural landmarks pair effortlessly with nearby heritage towns for a balanced getaway.
+                    </p>
+
+                    <h4 class="fw-bold mb-3">Key Highlights</h4>
+                    <ul class="list-group list-group-flush mb-4">
+                        <li class="list-group-item px-0"><strong>Panoramic Viewpoints:</strong> Elevated decks offering sweeping vistas of the falls and rocky river gorges.</li>
+                        <li class="list-group-item px-0"><strong>Monsoon Magic:</strong> Peak water flow between July and October creates dramatic mist and lush surroundings.</li>
+                        <li class="list-group-item px-0"><strong>Nature Trails &amp; Boating:</strong> Calm downstream stretches ideal for scenic boat rides and photography.</li>
+                    </ul>
+
+                    <a href="destination.html" class="btn btn-outline-dark">&larr; Back to All Destinations</a>
+                </div>
+
+                <!-- RIGHT COLUMN (Quick Facts Sidebar) -->
+                <div class="col-lg-4">
+                    <div class="card shadow-sm border-0 bg-light">
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold mb-3">Quick Facts</h5>
+                            <ul class="list-unstyled mb-4 small">
+                                <li class="mb-2"><strong>Best Time to Visit:</strong><br><span class="text-muted">July to November (Post-Monsoon)</span></li>
+                                <li class="mb-2"><strong>Timings:</strong><br><span class="text-muted">7:00 AM – 6:00 PM (Daily)</span></li>
+                                <li class="mb-2"><strong>Entry Fee:</strong><br><span class="text-muted">₹20 – ₹50 per person</span></li>
+                                <li class="mb-2"><strong>Recommended Duration:</strong><br><span class="text-muted">Half Day</span></li>
+                                <li class="mb-2"><strong>Nearest Connectivity:</strong><br><span class="text-muted">City Center &amp; Railhead (25–40 km)</span></li>
+                            </ul>
+                            <div class="d-grid gap-2">
+                                <a href="itineraries.html" class="btn btn-warning fw-semibold">View 3-Day Itinerary</a>
+                                <a href="stay.html" class="btn btn-outline-dark btn-sm">Find Nearby Stays</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer class="bg-dark text-light pt-5 pb-4 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>Heritage Trails</h5>
+                    <p class="small text-secondary">Curated cultural guides, architectural deep-dives, and regional
+                        travel itineraries.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="destination.html" class="text-secondary text-decoration-none">All
+                                Destinations</a></li>
+                        <li class="mb-1"><a href="itineraries.html" class="text-secondary text-decoration-none">Travel
+                                Itineraries</a></li>
+                        <li class="mb-1"><a href="cuisine.html" class="text-secondary text-decoration-none">Local
+                                Cuisine</a></li>
+                        <li class="mb-1"><a href="festival.html" class="text-secondary text-decoration-none">Festival
+                                Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h6>Plan Your Visit</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="about.html" class="text-secondary text-decoration-none">About Us</a>
+                        </li>
+                        <li class="mb-1"><a href="tips.html" class="text-secondary text-decoration-none">Travel Tips</a></li>
+<li class="mb-1"><a href="faq.html" class="text-secondary text-decoration-none">FAQs</a></li>
+                        <li class="mb-1"><a href="stay.html" class="text-secondary text-decoration-none">Where to
+                                Stay</a></li>
+                        <li class="mb-1"><a href="gallery.html" class="text-secondary text-decoration-none">Photo
+                                Gallery</a></li>
+                        <li class="mb-1"><a href="contact.html" class="text-secondary text-decoration-none">Contact &
+                                Inquiries</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-center small text-secondary mb-0">© 2026 Heritage Trails. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

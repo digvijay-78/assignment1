@@ -1,0 +1,66 @@
+<!-- 3.Bus Ticket Booking Form
+Scenario: Build a ticket booking form for a bus reservation system. Include:
+
+Passenger Name
+Age
+Gender (Radio buttons)
+Source and Destination (Two dropdowns with at least 5 cities each)
+Date of Travel (Date input)
+Book Ticket button
+Objective: Practice using dropdowns and date inputs effectively.
+IMG-20260929-WA0002.jpg -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Ticket Booking Form</title>
+</head>
+<body>
+    <h2>Bus Ticket Booking Form</h2>
+    <form >
+        <label for="name">Passenger Name</label>
+        <input type="text" name="pasangername" placeholder="enter the name" required>
+        <br><br>
+        <label for="age">Age</label>
+        <input type="number" max="100" min="1" name="age" placeholder="enter the age" required>
+        <br><br>
+        <label for="gender">Gender</label>
+        <input type="radio" name="gender" value="male">male
+        <input type="radio" name="gender" value="female">female
+        <input type="radio" name="gender" value="other">others
+        <br><br>
+        <!-- Source and Destination (Two dropdowns with at least 5 cities each) -->
+         <label for="s&d">Source and Destination</label>
+         <select name="source">
+            <option value="" disabled selected >souce</option>
+
+            <option >dhar</option>
+            <option >indore</option>
+            <option >bhopal</option>
+            <option >ujjain </option>
+            <option >devas</option>
+         </select>
+         <select name="destination">
+            <option value="" disabled selected >destination</option>
+            <option >dhar</option>
+            <option >indore</option>
+            <option >bhopal</option>
+            <option >ujjain </option>
+            <option >devas</option>
+             
+         </select>
+         <br><br>
+        <!-- Date of Travel (Date input) -->
+         <label for="date">Date of Travel</label>
+         <input type="date" name="date" required>
+         <br><br>
+        <!-- Book Ticket button -->
+         <label for="book">Book Ticket</label>
+         <input type="submit" value="book ticket ">
+        
+
+        </form>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Trails | Festival Calendar</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Heritage Trails</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item" >
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Destinations
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="destination.html">All Destinations</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="place_temple.html">Ancient Temples</a></li>
+                            <li><a class="dropdown-item" href="place_forts.html">Historic Forts</a></li>
+                            <li><a class="dropdown-item" href="place_wildlife.html">Wildlife Reserves</a></li>
+                            <li><a class="dropdown-item" href="place_waterfalls.html">Scenic Waterfalls</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="itineraries.html">Itineraries</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link "  href="cuisine.html">Cuisine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="stay.html">Stay</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search" action="destination.html">
+                    <input class="form-control me-2" type="search" placeholder="Search places..." aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+<main>
+        <!-- 1. PAGE HEADER -->
+        <header class="bg-dark text-white py-5 text-center">
+            <div class="container">
+                <h1 class="fw-bold">Festival Calendar</h1>
+                <p class="lead text-secondary mb-0">Classical dance nights, heritage fairs &amp; vibrant seasonal celebrations.</p>
+            </div>
+        </header>
+
+        <!-- 2. FEATURED FESTIVALS (2-COLUMN CARDS) -->
+        <section class="container my-5">
+            <h2 class="text-center fw-bold mb-4">Annual Cultural Highlights</h2>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="images/festival1.jpg" class="card-img-top" alt="Classical Dance Festival">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title fw-bold">Classical Dance Festival</h4>
+                            <h6 class="card-subtitle mb-2 text-body-secondary">February • Temple Courtyard</h6>
+                            <p class="card-text text-muted">
+                                A week-long open-air celebration where renowned classical dancers perform against the dramatic backdrop of illuminated ancient stone temples.
+                            </p>
+                            <span class="badge bg-warning text-dark align-self-start mt-auto">Annual Highlight</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-6">
+                    <div class="card h-100 shadow-sm border-0">
+                        <img src="images/festival2.jpg" class="card-img-top" alt="Heritage Lights & Fair">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title fw-bold">Heritage Lights &amp; Craft Fair</h4>
+                            <h6 class="card-subtitle mb-2 text-body-secondary">November • Fort Grounds</h6>
+                            <p class="card-text text-muted">
+                                Experience folk music evenings, traditional handloom stalls, clay-lamp illuminations, and regional street food during the autumn festive season.
+                            </p>
+                            <span class="badge bg-dark align-self-start mt-auto">Cultural Fair</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer class="bg-dark text-light pt-5 pb-4 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>Heritage Trails</h5>
+                    <p class="small text-secondary">Curated cultural guides, architectural deep-dives, and regional
+                        travel itineraries.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="destination.html" class="text-secondary text-decoration-none">All
+                                Destinations</a></li>
+                        <li class="mb-1"><a href="itineraries.html" class="text-secondary text-decoration-none">Travel
+                                Itineraries</a></li>
+                        <li class="mb-1"><a href="cuisine.html" class="text-secondary text-decoration-none">Local
+                                Cuisine</a></li>
+                        <li class="mb-1"><a href="festival.html" class="text-secondary text-decoration-none">Festival
+                                Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h6>Plan Your Visit</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="about.html" class="text-secondary text-decoration-none">About Us</a>
+                        </li>
+                        <li class="mb-1"><a href="tips.html" class="text-secondary text-decoration-none">Travel Tips</a></li>
+<li class="mb-1"><a href="faq.html" class="text-secondary text-decoration-none">FAQs</a></li>
+                        <li class="mb-1"><a href="stay.html" class="text-secondary text-decoration-none">Where to
+                                Stay</a></li>
+                        <li class="mb-1"><a href="gallery.html" class="text-secondary text-decoration-none">Photo
+                                Gallery</a></li>
+                        <li class="mb-1"><a href="contact.html" class="text-secondary text-decoration-none">Contact &
+                                Inquiries</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-center small text-secondary mb-0">© 2026 Heritage Trails. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

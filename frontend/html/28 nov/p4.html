@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <p>Please fill the form carefully.</p>
+    <form >
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label >full name:</label>
+            <input type="text" name="name" maxlength="30" placeholder="enter your full name" required>
+            <br><br>
+            <label for="email">Email</label>
+            <input type="email" name="email" placeholder="example@gmail.com" required>
+            <br><br>
+            <label for="pass">password</label>
+            <input type="password" name="password" required>
+            <br><br>
+            <label for="gender">gender</label>
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="Female">FeMale
+            <input type="radio" name="gender" value="others">other
+            <br><br>
+            <label for="mobile">Mobile number</label>
+            <input type="tel" name="mobile" placeholder="+91 9876543210" required>
+            <br><br>
+            <label for="profile">Profile Photo</label>
+            <input type="file" name="photo" accept="image/*">
+            <br><br>
+            <label>Age:</label>
+            <input type="number" name="age" min="1" max="100" value="18">
+            <br><br>
+            <label >Website:</label>
+            <input type="url" name="website" placeholder="https://example.com">
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Address Details</legend>
+            <label >Address:</label>
+            <textarea name="address" rows="3" cols="35" placeholder="Enter your address"></textarea>
+            <br><br>
+            <label>Country:</label>
+            <select name="country">
+                <option value="" selected disabled>-- Select Country --</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+                <option>Canada</option>
+            </select>
+            <br><br>
+            <label>State:</label>
+            <select name="state">
+                <option value="" selected disabled>-- Select State --</option>
+                <option>Madhya Pradesh</option>
+                <option>Maharashtra</option>
+                <option>Rajasthan</option>
+                <option>Gujarat</option>
+            </select>
+            <br><br>
+            <label>City:</label>
+            <select name="city">
+                <option value="" selected disabled>-- Select City --</option>
+                <option>Indore</option>
+                <option>Bhopal</option>
+                <option>Ujjain</option>
+                <option>Rewa</option>
+            </select>
+            <br><br>
+            <label>Pin Code:</label>
+            <input type="text" name="pincode" maxlength="6" placeholder="Enter pin code">
+        </fieldset>
+        <fieldset>
+            <legend>Course Selection</legend>
+            <label >Select your preferred courses:</label>
+            <input type="checkbox" name="course" value="HTML"> HTML
+            <input type="checkbox" name="course" value="css">css 
+            <input type="checkbox" name="course" value="js"> js
+            <input type="checkbox" name="course" value="py">py 
+            <input type="checkbox" name="course" value="c++">c++ 
+            <input type="checkbox" name="course" value="java">java 
+            <br><br>
+
+            <label>Select your favorite subject:</label>
+            <select name="subject">
+                <option value="" selected disabled>-- Select Subject --</option>
+                <option>Python</option>
+                <option>Java</option>
+                <option>Mathematics</option>
+                <option>Computer Science</option>
+            </select>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Additional information</legend>
+            <label >preferred time</label>
+            <input type="time" name="time">
+            <br><br>
+            <label >Color Choice:</label>
+            <input type="color" name="color" >
+            <br><br>
+            <label>Range(Experience):</label>
+            <input type="range" name="exp" min="0" max="10" value="5" >0-10years\
+            <label >Upload resume</label>
+            <input type="file" name="resume" accept=".pdf,.doc">
+        </fieldset>
+        <br>
+        <h3>Educational Details</h3>
+        <table border="1">
+            <tr>
+                <th>S no.</th>
+                <th>Institute name</th>
+                <th>Degree</th>
+                <th>year</th>
+                <th>Percentage</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Abc School</td>
+                <td>10th</td>
+                <td>2019</td>
+                <td>92%</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>xyz</td>
+                <td>12th</td>
+                <td>2021</td>
+                <td>88%</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>ABC</td>
+                <td>Btech</td>
+                <td>2025</td>
+                <td>85%</td>
+            </tr>
+        </table>
+        <br>
+        <h3>Hobbies</h3>
+        <ul>
+            <li>Reading</li>
+            <li>coding</li>
+            <li>playing games</li>
+            <li>traveling</li>
+        </ul>
+        <h3>Instructions</h3>
+        <ol>
+            <li>fill all the fields</li>
+            <li>upload a recent  photo</li>
+            <li>sumbit the form</li>
+        </ol>
+        <h3>Progress</h3>
+        <progress value="70" max="100" ></progress>70%
+        <h3>Skills Meter</h3>
+        <meter value="8" max="10"></meter>8 out of 10
+        <br>
+        <h3>Sample Image</h3>
+        <img src="p4.jpeg" alt="Beautiful Nature" width="180" height="70">
+        <h3>Audio Sample</h3>
+        <audio src=""></audio> 
+        <h3>Video Sample</h3>
+        <video src=""></video>
+        <br>
+        <input type="submit" name="sumbit">
+        <input type="reset" name="reset" >
+    </form>
+</body>
+</html>
