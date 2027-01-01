@@ -1,0 +1,118 @@
+<!-- 2. Registration Form(1.5 marks)
+
+Create a registration form containing the following fields:
+
+- Full Name, Email, Password, Confirm Password, Mobile Number
+- Date of Birth, Gender (radio buttons), Profile Photo (file input)
+- Qualification (dropdown), Course (dropdown)
+- Technologies Known (checkboxes)
+- Address (textarea), Website URL, Joining Date
+- Skill Level (range input), Favorite Color (color input)
+- Terms and Conditions (checkbox) -->
+<!-- 
+
+3. Form Buttons and Validation (1.5)
+- Add Submit, Reset buttons.
+- Use appropriate button types.
+- Apply HTML5 validation attributes such as `required`, `minlength`, `maxlength`, `pattern`, and `min` wherever appropriate. -->
+
+ <!-- Add a Back to Home link on the registration page. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form >
+        <h1>Registration Form</h1>
+        <div>
+            Full Name: <input type="text" name="fullname" placeholder="Full Name" required>
+            <br>
+            <br>
+            Email: <input type="email" name="email" placeholder="enter Email" required>
+
+            <br>
+            <br>    
+            password:<input type="password" name="password" placeholder="Password" required minlength="8">
+            <br>
+            <br>
+            Confirm Password: <input type="password" name="confirm_password" placeholder="Confirm Password" required minlength="8">
+            <br>
+            <br>
+            mobile Number:<input type="tel" name="mobile" placeholder="enter the mobile no" minlength="10" maxlength="12" required >
+            <br>
+            <br>
+            Date of Birth:<input type="date" name="dob" required>
+            <br>
+            <br>
+            Gender:<input type="radio" name ="gender" value="male" required>Male
+            <input type="radio" name ="gender" value="female" required>Female
+            <input type="radio" name ="gender" value="other" required>others
+            <br>
+            <br>
+            profile photo:<input type="file" name="profile" accept=".jpg" required>
+            <br>
+            <br>
+            Qualifications:<select name="qua" required>
+                <option value="" disabled selected>Select Qualification</option>
+                <option value="btech">B.Tech</option>
+                <option value="mtech">M.Tech</option>
+                <option value="mba">mba</option>
+                <option value="bba">bba</option>
+                <option value="barvi">12th</option>
+                <option value="dasvi">10th</option>
+            </select>
+            <br>  
+            <br>  
+            course: <select name="course" required>
+                <option value="" disabled selected>Select Course</option>
+                <option value="java">Java</option>
+                <option value="py">Python</option>
+                <option value="c">C++</option>
+                <option value="sql">MY sql</option>
+                <option value="JS">JavaScript</option>
+            </select>
+            <br>
+            <br>
+            technologies :<input type="checkbox" name="tech" value="java">Java
+            <input type="checkbox" name="tech" value="py">Python
+            <input type="checkbox" name="tech" value="js">JAvascript
+            <input type="checkbox" name="tech" value="c">C++
+            <input type="checkbox" name="tech" value="sql">My Sql
+
+
+            <br>
+            <br>
+            address:<textarea name="address" placeholder="enter the address" required></textarea>
+            <br>
+            <br>
+
+            website url:<input type="url" name="website" placeholder="enter the website url" required>
+            <br>  
+            <br>
+            joining date:<input type="date" name="joining" required>
+            <br>   
+            <br>
+            Skill Level:<input type="range" name="skill" min="1" max="10" required>
+            <br>
+            <br>
+            Favorite Color:<input type="color" name="color" >
+            <br>
+            <br>
+            Terms and Conditions: <input type="checkbox" name="terms" required>
+            <br>
+            <br>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            <br>
+            <br>
+            <a href="index.html">Back to Home</a>
+        </div>
+    </form>
+    
+</body>
+</html>

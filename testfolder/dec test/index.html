@@ -1,0 +1,55 @@
+<!-- QNO 1: HTML & CSS Practical Assessment(6 marks)
+
+Student Registration Portal
+============================
+
+A technical training institute wants to develop a Student Registration Portal using HTML5 and CSS3.
+
+Requirements
+
+1. Home Page and Navigation Bar(1.5 marks)
+- Create a navigation bar containing Home, About Us, Courses, Contact Us, and Registration links.
+- Use CSS Flexbox to align the navigation items.
+- Apply hover effects, background colors, padding, and spacing.
+- Clicking Registration must open `register.html`.
+
+4. Links and Navigation
+- Add a Register Now link on the home page that opens the registration page.
+- Add a Back to Home link on the registration page.
+- Add an external link to the institute's website.
+
+
+
+Technical Instructions
+- Create `index.html`, `register.html`, and `style.css`.
+- Use HTML5 and CSS3 only.
+- Do not use JavaScript, Bootstrap, or other CSS frameworks.
+- Ensure all links and buttons work as expected.
+- -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+                <a href="index.html" class="hover" style="border: 2px solid rgb(32,234,43); border-radius: 10px; padding: 10px; margin: 5px;">Home</a>
+                <a href="" class="hover"style="border: 2px solid rgb(32,234,43); border-radius: 10px; padding: 10px; margin: 5px;">About Us</a>
+                <a href="" class="hover" style="border: 2px solid rgb(32,234,43); border-radius: 10px; padding: 10px; margin: 5px;">Courses</a>
+                <a href="" class="hover" style="border: 2px solid rgb(32,234,43); border-radius: 10px; padding: 10px; margin: 5px;">Contact Us</a>
+               <a href="register.html" class="hover" style="border: 2px solid rgb(32,234,43); border-radius: 10px; padding: 10px; margin: 5px;">Registration</a>
+            </div>
+        </div>
+    </nav>
+    <a href="register.html">Back to Home</a>
+
+    
+</body>
+</html>

@@ -1,0 +1,457 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo">
+        hello<b>World</b>
+        <span style="display: none;">Hidden text</span>
+    </div>
+    <script>
+        let demo=document.getElementById("demo")
+        console.log(demo.innerText)
+        console.log(demo.textContent)
+        console.log(demo.innerHTML)
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="photo.jpeg" alt="myimage" id="photo">
+    <script>
+        let image=document.getElementById("photo")
+        console.log(image.getAttribute("src"));
+        console.log(image.getAttribute("alt"));
+
+
+        image.setAttribute("alt","nature picture")
+        image.setAttribute("title","best picture")
+        
+        console.log(image.getAttribute("alt"));
+        console.log(image.getAttribute("title"));
+
+        image.removeAttribute("title")
+        console.log(image.getAttribute("title"));
+
+        console.log(image.hasAttribute("title"));
+        console.log(image.hasAttribute("src"));
+        
+        
+        
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        window.alert("heyyy guysss")
+        alert("next alrt")
+        console.log("areeeee");
+   </script>
+</body>
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let name="dipu"
+       let age=30
+       alert("Name:"+name+"\n age is : "+age)
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let res=confirm("do u want to continue")
+       console.log(res);//true and false
+       
+   </script>
+</body>
+</html> -->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let res=confirm("do u want to continue")
+       console.log(res);//true and false
+       
+       if (res===true){
+        console.log("selected ok");
+        
+       }
+       else{
+        console.log("u selected cancel");
+       }
+       
+   </script>
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let res=confirm("do u want to continue")
+       console.log(res);//true and false
+       
+       if (res===true){
+        console.log("selected ok");
+        
+       }
+       else{
+        console.log("u selected cancel");
+       }
+       
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="alert('button click')">click here</button>
+    <script>
+       
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" onkeyup="console.log('key released')">
+    <script>
+       
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">click here</button>
+    <script>
+       const button=document.getElementById("btn")
+       button.onclick=function(){
+        alert("welcome to JS")
+       }
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">click here</button>
+    <script>
+       const button=document.getElementById("btn")
+       button.onclick=function(){
+        alert("welcome to JS")
+       }
+
+       button.onclick=function(){
+        alert("we are learning EVents ")
+       }// override kr dega 
+   </script>
+</body>
+
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">click here</button>
+    <script>
+       const button=document.getElementById("btn")
+       button.addEventListener("click",function(){
+        alert("welcome to JS")
+       })
+       
+       button.addEventListener("click",function(){
+        alert("We are learning JS")
+       })
+
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">click here</button>
+    <script>
+       const button=document.getElementById("btn")
+       button.addEventListener("click",function(){
+        alert("welcome to JS")
+       })
+       
+       button.addEventListener("click",function(){
+        alert("We are learning JS")
+       })
+
+   </script>
+</body>
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box">Mouse will be here</div>
+    <script>
+       const box=document.getElementById("box")
+       box.addEventListener("mouseenter",function(){
+        box.style.backgroundColor="orange"
+        box.textContent="New year party activated"
+       })
+       
+       box.addEventListener("mouseleave",function () {
+        box.style.backgroundColor="blue"
+        box.textContent="party over"
+       })
+
+       box.addEventListener("click",function () {
+        box.textContent="final magic"
+        box.style.backgroundColor="red"
+        
+       })
+       box.addEventListener("dblclick",function () {
+        box.textContent="final "
+        box.style.backgroundColor="pink"
+        
+       })
+
+   </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="likebtn">like</button>
+    <p id="count">like:0</p>
+    <script>
+    let like=0
+       const likebtn=document.getElementById("likebtn")
+       likebtn.addEventListener("click",function(){
+        like++
+        document.getElementById("count").textContent="like:"+like
+       })
+
+   </script>
+</body>
+</html> -->
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="likebtn">like</button>
+    <p id="count">like:0</p>
+    <script>
+    let like=0
+       const likebtn=document.getElementById("likebtn").addEventListener("click",function(){
+        like++
+        document.getElementById("count").textContent="like:"+like
+       })
+
+   </script>
+</body>
+</html> -->
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="password" id="pass" placeholder="enter pass">
+    <button id="toggle">Show password</button>
+    <script>
+   const pass=document.getElementById("pass")
+   const btn=document.getElementById("toggle")
+   btn.addEventListener("click",function () {
+    if (pass.type==="password"){
+        pass.type="text"
+        btn.textContent="hide password"
+    }
+    else{
+        pass.type="password"
+        btn.textContent="show password"
+    }
+    
+   })
+
+   </script>
+</body>
+</html> -->
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="password" id="pass" placeholder="enter pass">
+    <button id="toggle">Show password</button>
+    <script>
+   const pass=document.getElementById("pass")
+   const btn=document.getElementById("toggle")
+   btn.addEventListener("click",function () {
+    if (pass.type==="password"){
+        pass.type="text"
+        btn.textContent="hide password"
+    }
+    else{
+        pass.type="password"
+        btn.textContent="show password"
+    }
+    
+   })
+
+   </script>
+</body>
+</html> -->

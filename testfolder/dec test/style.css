@@ -1,0 +1,61 @@
+/* 5. CSS Styling(1.5)
+- Create an external stylesheet named `style.css`.
+- Center the registration form inside a styled container.
+- Apply margins, padding, borders, rounded corners, and box shadows.
+- Style all input fields, labels, and buttons.
+- Add hover and focus effects.
+- Make the form responsive for mobile screens. */
+/* 1. Home Page and Navigation Bar(1.5 marks)
+- Create a navigation bar containing Home, About Us, Courses, Contact Us, and Registration links.
+- Use CSS Flexbox to align the navigation items.
+- Apply hover effects, background colors, padding, and spacing.
+- Clicking Registration must open `register.html`. */
+
+div{
+    margin: 0 auto;
+    padding: 10px;
+    width: 80%;
+    height: 100%;
+    background-color:rgb(151, 201, 173);
+}
+h1
+{
+    text-align: center;
+    color:red;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(151, 201, 173);
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+    border-radius: 10px;
+    height: 50%;
+}
+.hover:hover {
+    background-color: rgb(151, 201, 173);
+    color: rgb(202, 74, 187);
+    border-radius: 10px;
+    padding: 5px;
+    height: 50%;
+    width: 100%;
+}
+.container{
+    color: aqua;
+    width: 100%;
+    height: 50%;
+    border: 2px solid rgb(32,234,43);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    
+    
+
+}
+body{
+    background-color: rgb(240, 180, 157);
+}

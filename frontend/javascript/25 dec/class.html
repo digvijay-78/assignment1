@@ -1,0 +1,391 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <h2 id="check">student details</h2>
+        <p id="info">JS batch</p>
+    </div>
+    <script>
+        let c=document.getElementById("check");
+        console.log(c.parentElement.id);
+        console.log(c.nextElementSibling.id);
+        console.log(c.parentElement.children.length);
+        console.log(c);
+        console.dir(c);
+    </script>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <h2 id="check">student details</h2>
+        <p id="info">JS batch</p>
+    </div>
+    <script>
+        console.log(document)
+        console.log(document.title)
+        console.log(document.url)
+        console.log(document.body)
+    </script>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="mainheading">welcome</h1>
+    <p class="info">lorem 10</p>
+    <p class="info">lorem 10</p>
+    <button >click</button>
+    <script>
+        let h=document.getElementById("mainheading");
+        console.log(h);
+        console.log(h.textContent);
+    </script>
+</body>
+</html> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="mainheading">welcome</h1>
+    <p class="info">lorem 10</p>
+    <p class="info">lorem 10</p>
+     <h1 id="mainheading">areeeee</h1>
+    <button >click</button>
+    <script>
+        let h=document.getElementById("mainheading");
+        console.log(h);
+        console.log(h.textContent);
+    </script>
+</body>
+</html> -->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="mainheading">welcome</h1>
+    <p class="info">lorem 10</p>
+    <p class="info">lorem 10</p>
+    <button >click</button>
+    <script>
+        let h=document.getElementsByTagName("p");
+        console.log(h);
+        console.log(h.length);
+        console.log(h[0]);
+        console.log(h[0].textContent);
+    </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="mainheading">welcome</h1>
+    <p class="info">lorem 10</p>
+    <p class="info">lorem 10</p>
+    <button >click</button>
+    <script>
+        let h=document.querySelector("#mainheading");
+        let p1=document.querySelector(".info");
+        let b=document.querySelector("button");
+        console.log(h);
+        console.log(h.textContent);
+        console.log(p1);
+        console.log(p1.textContent);
+        console.log(b);
+    </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <p class="info"> first para</p>
+        <p class="info">second para</p>
+    </div>
+    <script>
+        // let c=document.querySelector("#container");
+        // let p1=document.querySelector("p");
+        // console.log(p1.textContent);
+
+        let c=document.querySelector("p");
+        console.log(c.textContent);
+    </script>
+</body>
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+        <p class="info"> first para</p>
+        <p class="info">second para</p>
+        <p class="info">3 para</p>
+        <p class="info">4 para</p>
+        <p class="info">5 para</p>
+    <script>
+       
+        let c=document.querySelectorAll("p");
+        c.forEach(function(element){
+            console.log(element.textContent);
+        })
+        console.log(c);
+        console.log(c[0].textContent);
+        console.log(c[1].textContent);
+    </script>
+</body>
+</html> -->
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <p class="info"> first para</p>
+        <p class="info">second para</p>
+        <p class="info">3 para</p>
+        <p class="info">4 para</p>
+        <p class="info">5 para</p>
+    <script> 
+        let c=document.querySelectorAll("p");
+        c.forEach(function(element){
+            console.log(element.textContent);
+        })
+        console.log(c);
+        console.log(c[0].textContent);
+        console.log(c[1].textContent);
+    </script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+        <p class="info"> first para</p>
+        <p class="info">second para</p>
+        <p class="info">3 para</p>
+        <p class="info">4 para</p>
+        <p class="info">5 para</p>
+    <script>
+       
+        let c=document.querySelectorAll("p");
+        c.forEach(function(element){
+           element.style.color="red";
+           element.style.fontSize="20px";
+           element.style.backgroundColor="yellow"
+        })
+        
+    </script>
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+        <p class="info"> first para</p>
+        <p class="info">second para</p>
+        <p class="info">3 para</p>
+        <p class="info">4 para</p>
+        <p class="info">5 para</p>
+    <script>
+       
+        let c=document.querySelectorAll("p");
+        for(let i=0;i<c;i++){
+            console.log(c[i].textContent)
+            c[i].style.color="red"
+        }
+    </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+        <p id="info"> helllloooo</p>
+       
+    <script>
+       
+        let p1=document.getElementById("info")
+        console.log(p1.textContent)
+        p1.textContent="welcome to js"
+        console.log(p1.textContent)
+        p1.textContent="<b>welcome to js</b>"
+    </script>
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+        <div id="container">
+
+        </div>
+       
+    <script>
+       
+        let c=document.getElementById("container")
+        c.innerHTML="<h1> welcome guysss </h1><p> heyyyy</p>"
+    </script>
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+        <div id="container">
+            hello <b>java</b>
+            <span>student</span>
+        </div>
+       
+    <script>
+
+        let content=document.getElementById("container")
+        console.log(content.innerText)
+
+    </script>
+</body>
+</html> -->
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+        <div id="container">
+            <p>java</p>
+            <p>js</p>
+            <p>py</p>
+        </div>
+       
+    <script>
+
+        let content=document.getElementById("container")
+        console.log(content.innerText)
+
+    </script>
+</body>
+</html>
